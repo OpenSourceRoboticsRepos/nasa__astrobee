@@ -155,4 +155,4 @@ Build logs and the demo log from this machine: `/data/ecervera/replication_scrat
 ## Maintenance (2026-12-20)
 
 - The GHCR image build (GitHub Actions, osrr-docker.yml) failed at checkout: `submodules: recursive` tries the private ssh submodules submodules/avionics and submodules/platform (babelfish.arc.nasa.gov). The image does not use them (description/media is fetched inside docker/Dockerfile.demo), so the workflow now checks out without submodules (tools/workflow_no_submodules.txt, read by tools/make_workflow.py). No change to the Docker files; the result above is unchanged.
-- CI result: CI_PENDING
+- CI result: GitHub Actions run 50678222969 succeeded; image pushed to ghcr.io/opensourceroboticsrepos/nasa__astrobee:demo.
